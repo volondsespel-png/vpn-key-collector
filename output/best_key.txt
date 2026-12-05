@@ -1,1 +1,1 @@
-vless://a1d69878-0827-46e4-8b6f-fe6b6bfb82d4@ipfast.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=uss.ir&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#bored_vpn
+vless://33275620-4a54-4c21-b7e2-4297f07ee92d@172.67.147.198:443?security=tls&type=xhttp&path=/1GW9HhXbMLBqRcqr4PeJdwP0bZt&host=ccccc.88-02.kdns.fr&packetEncoding=none&alpn=http/1.1&sni=ccccc.88-02.kdns.fr&fp=android&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D
