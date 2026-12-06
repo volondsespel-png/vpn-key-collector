@@ -1,1 +1,1 @@
-vless://7327168e-4da6-4104-82ab-d52dd7128c47@104.17.161.24:2087?path=/?u=ommkkobot&security=tls&encryption=none&insecure=0&host=nova-mango-cloud-c883.nova-5dd64d.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=nova-mango-cloud-c883.nova-5dd64d.workers.dev#10
+vless://ec7b8366-7003-4363-802a-9a08494ffc40@ppppppppp.044444444.xyz:443?type=xhttp&security=tls&fp=chrome&sni=ppppppppp.044444444.xyz&path=/puYU12DyuzVYKBoomq&host=ppppppppp.044444444.xyz&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D
