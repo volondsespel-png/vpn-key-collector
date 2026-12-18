@@ -1,1 +1,1 @@
-vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@104.16.231.132:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=lay-prairie-corporation-lines.trycloudflare.com&type=ws&headerType=none&host=lay-prairie-corporation-lines.trycloudflare.com&path=%2FAXiiovrXQp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Nuremberg%20%28West%29%20%7C%20%5BBL%5D
+vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228.nip.io:443?type=ws&security=tls&path=/ray&sni=20.94.203.228.nip.io#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Redmond%20%7C%20%5BBL%5D
