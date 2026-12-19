@@ -1,1 +1,1 @@
-vless://f87e8701-9fe5-7c3e-8f96-ec9d8f80740f@inch.crossnet.ir:443?path=/login&security=tls&alpn=http/1.1&encryption=mlkem768x25519plus.native.0rtt.9qMhM75uBymVsaqkuASsOiemtTKtGmgJOhIwmI7vpHU&insecure=0&host=djweh9i8ltdsj.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=djweh9i8ltdsj.cloudfront.net#🇩🇪246242 | ⚡️Telegram = t.me/SOSkeyNET
+vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228.nip.io:443?alpn=h2%2Chttp%2F1.1&path=%2Fray&security=tls&sni=20.94.203.228.nip.io&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Redmond%20%7C%20%5BBL%5D
