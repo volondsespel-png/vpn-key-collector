@@ -1,1 +1,1 @@
-vless://InternetAzadRobot@fastly.com:80?mode=auto&path=/tofan&security=none&encryption=none&host=sv6tignal.global.ssl.fastly.net&type=xhttp#TEL;Father_vpn
+vless://78790a93-0651-4791-950d-11f9ced6b2c0@x6.000016.kdns.fr:443?encryption=none&security=tls&sni=x6.000016.kdns.fr&fp=chrome&alpn=h2&type=xhttp&host=x6.000016.kdns.fr&path=%2FXGPPTLPOB596aqYX66up&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Elk%20Grove%20Village%20%7C%20%5BBL%5D
