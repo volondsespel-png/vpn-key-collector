@@ -1,1 +1,1 @@
-vless://9f0ae76a-6afb-4ac4-b545-1a25f01d594e@u7.000000805.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=u7.000000805.kdns.fr&path=/46asRZ6504vrn9Qs0vTgoOjjtzZc&host=u7.000000805.kdns.fr&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Buffalo%20%7C%20%5BBL%5D
+vless://d6a909a7-d8d7-44e3-8c81-a0e1ddae231b@199.232.78.159:443?path=/&security=tls&encryption=none&insecure=0&host=SvnTeamChannel.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=ssl.fastly.com#🇺🇸139836 | ⚡️Telegram = t.me/SOSkeyNET
