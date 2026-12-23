@@ -1,1 +1,1 @@
-vless://9be9e1e4-d1fc-4423-b22d-cd07a4381acb@104.26.14.111:443?host=cj1-e06.pages.dev&path=%2F&security=tls&sni=cj1-e06.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
+vless://429efff7-16bd-499e-85a5-a6f4b89c2773@www.speedtest.net:80?security=none&encryption=none&type=ws&host=cxrolvpn.vipserver2.workers.dev&path=/FkJEHRUYQOp0TIQ5?ed=2560#CxrolVPN Free (1)
