@@ -1,1 +1,1 @@
-vless://429efff7-16bd-499e-85a5-a6f4b89c2773@www.speedtest.net:80?security=none&encryption=none&type=ws&host=cxrolvpn.vipserver2.workers.dev&path=/FkJEHRUYQOp0TIQ5?ed=2560#CxrolVPN Free (1)
+vless://3f1382ee-c2a4-5fb3-7632-0bcfa694e581@inch.crossnet.ir:443?path=/login&security=tls&alpn=h3,h2&encryption=none&insecure=0&host=djweh9i8ltdsj.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=djweh9i8ltdsj.cloudfront.net#[ًں‡¬ًں‡§]t.me/ConfigsHub
