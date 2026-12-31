@@ -1,1 +1,1 @@
-vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?path=/yay&security=none&encryption=none&host=d37bawnvqx75hf.cloudfront.net&type=ws#filembad-225
+vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv44.zedmodeonfu.cyou:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM--ZEDMODEONVPN--ZEDMODEON--ZEDMODEONVPN--JOIN--ZEDMODEONVPN--ZEDMODEON-CHANNEL--ZEDMODEONVPNed=2048&security=tls&alpn=h2&encryption=none&insecure=0&host=janice.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#configraygan
