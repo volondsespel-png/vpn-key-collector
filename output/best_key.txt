@@ -1,1 +1,1 @@
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?alpn=http%2F1.1&fp=firefox&host=tm-google-cloud-260151848748.europe-west3.run.app&path=%2F&security=tls&sni=play.google.com&type=ws&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://InternetAzadRobot@fastly.com:80?mode=auto&path=/tofan&security=none&encryption=none&host=sv6tignal.global.ssl.fastly.net&type=xhttp#TEL;Father_vpn
